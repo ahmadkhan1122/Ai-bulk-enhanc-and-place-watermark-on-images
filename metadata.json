@@ -1,0 +1,5 @@
+{
+  "name": "Ai Enhancer",
+  "description": "An AI-powered tool to upscale and enhance images in bulk. Choose from multiple enhancement options like HD, 4K, 8K, and Ultra HDR to add stunning detail and clarity to your photos, processing up to 12 images per session.",
+  "requestFramePermissions": []
+}
